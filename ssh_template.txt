@@ -14,4 +14,3 @@ sudo systemctl enable --now ssh
 sudo systemctl enable ufw && sudo ufw enable 
 #then verify with:
 sudo ufw status
-sudo
