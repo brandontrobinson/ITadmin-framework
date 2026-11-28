@@ -1,0 +1,17 @@
+#! /bin/bash
+#ssh tunnel command template:'ssh -L [LOCAL_IP:]LOCAL_PORT:DESTINATION:DESTINATION_PORT [USER@]SSH_SERVER'
+
+#dafampc IP:192.168.0.26
+
+ssh -L LOCAL_IP:28 dafampc@192.168.0.26
+
+
+sudo ufw status
+#if ufw reads "Status: inactive" then run:
+sudo apt install openssh-server -y
+sudo systemctl enable --now ssh
+
+sudo systemctl enable ufw && sudo ufw enable 
+#then verify with:
+sudo ufw status
+sudo
